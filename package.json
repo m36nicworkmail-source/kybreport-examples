@@ -1,0 +1,24 @@
+{
+  "name": "kybreport-examples",
+  "version": "0.1.0",
+  "description": "Runnable examples for KYBReport (https://kybreport.com): free preview, x402 dry-run / paid client, and MCP tool check.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "preview": "node examples/free-preview.mjs",
+    "dry-run": "node examples/x402-client.mjs --dry-run",
+    "dry-run:report": "node examples/x402-client.mjs --dry-run --tier=report",
+    "mcp-check": "node examples/mcp-check.mjs",
+    "paid:quick": "node examples/x402-client.mjs --tier=quick",
+    "paid:report": "node examples/x402-client.mjs --tier=report"
+  },
+  "optionalDependencies": {
+    "@x402/fetch": "^2.35.0",
+    "@x402/evm": "^2.35.0",
+    "viem": "^2.48.0"
+  },
+  "license": "MIT"
+}

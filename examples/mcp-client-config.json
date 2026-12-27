@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kybreport": {
+      "type": "http",
+      "url": "https://kybreport.com/mcp"
+    }
+  }
+}
